@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Wishlist</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#FF6F61",
+              "background-light": "#fef7f6",
+              "background-dark": "#1c1413",
+              "text-light-primary": "#181114",
+              "text-light-secondary": "#8e6d68",
+              "text-dark-primary": "#ffffff",
+              "text-dark-secondary": "#a98983"
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<main class="flex-1 pb-24">
+<div class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 justify-between backdrop-blur-sm">
+<div class="text-text-light-primary dark:text-text-dark-primary flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-text-light-primary dark:text-text-dark-primary text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Jane Doe's Wishlist</h2>
+<div class="flex size-12 shrink-0 items-center"></div>
+</div>
+<div class="flex p-4 @container">
+<div class="flex w-full flex-col gap-4">
+<div class="flex gap-4 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-20 w-20 min-w-20" data-alt="Profile picture of Jane Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDqg24X1AoFDcxKiAb2WBe5I7H2tPtscToHcolpnbdtYMGRfe_eo87_2hDLj5eskiOfCMdztC9Bg7HvdsxeUqdCP5sXom76bQE0g5uKQQh93JDcMcFOno218ujjdJWnWn19rsWwMFN3yE5Oie_biA8jqTDtVonlajUfgwl-eidTMGuUNR_znC_YrbE4wH3THJnxKhpgEfs4DTxwMD-7CgZM8iaKchVS9YYDS-KxOFTnpraP-xhzaGKV235iMubFybk7maeWWLKEVs87");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-text-light-primary dark:text-text-dark-primary text-2xl font-bold leading-tight tracking-[-0.015em]">Jane Doe</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-base font-normal leading-normal">@janedoe</p>
+</div>
+</div>
+</div>
+</div>
+<div class="px-4">
+<div class="flex items-center justify-between gap-4 rounded-xl bg-primary/10 dark:bg-primary/20 p-4 shadow-[0_0_4px_rgba(0,0,0,0.05)]">
+<div class="flex flex-col gap-1">
+<p class="text-primary dark:text-primary text-base font-bold leading-tight">Birthday in 15 days</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">August 25th</p>
+</div>
+<div class="text-primary">
+<span class="material-symbols-outlined text-4xl">cake</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-4 p-4">
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-xl" data-alt="A pair of black noise-cancelling headphones on a minimalist background." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA12oAXAw7UVP2eDmJiYS5uZAge8FNa55qdyJIJhzMsgxm9hZ4plFyXnc2ABvMXBQIeT2dRLhWde3ZFP-GCUDihtau3KXhZKHFuBh6Ckqb4T0ehLg7z-JLfeuBAqC0OLKHaWVxmWsTLtol8mhFXauQ43JQzImiMY_2dlPZamYOX7xFWhBBPEwAqV_KqR6kEfPQ8QVZAGg2hYR36OuqeQqCwSSvQ5WtXhyLBoWs11NkPxAY1VkJ5UNCJ8bzb-KDXdcFN9SO5W3Eaq4iW");'></div>
+<div class="flex flex-col">
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-medium leading-normal">Noise-Cancelling Headphones</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Sony WH-1000XM5</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-xl" data-alt="A classic leather watch with a brown strap displayed on a wooden surface." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBEULM-_B59431avHCWB6hYiVqQ0Q6j3cVSyRdxlsXcPGeNqjezM88M77elXkPckraFvjo6G444xdbuuJxn0-MstDtJwDxQuOYk-bfxhqpptf20VN3ET68Q6HII22q_ooCAIgD-I4VIzoRBj24OmN9GJP63ZnYnKSVoJTh4MprMQJatlwwXO2piw85i5Z9KKgIRE0Wmr2j3qOAjKEmlVrMOpn8hRERmzYtGvKRaDlwhJabeKw8dlMpFjlDyMttjpNFQY5oSArzNaTT_");'></div>
+<div class="flex flex-col">
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-medium leading-normal">Classic Leather Watch</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Brown strap</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-xl" data-alt="A sleek white smart mug that maintains coffee temperature." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDMoqXWSpXcYo24eQopKkZ3VDY9dh3vl1azHTGFwATYu598RnGX3PAJ5gmOWfGCHCK1ZWsUhurTI1MHzJ-blhoYoxt2R23QO4fNIYqVpIP053UgIXJ09yW8Pxd95UGedPQz8y_ahK68Jeg1KP7renhm9W41D0CHdWqHrYvEJ9IoKBNFmvrSqg7SyMEncGTgvbXUgRRI-u81ODHsFMoNPGoO-a2h9XUpQaXOjDLi6gz9Ggb8vMkFoRfKFMPzMMd1mKJVBzWLzJJSDObT");'></div>
+<div class="flex flex-col">
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-medium leading-normal">Smart Mug</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Keeps coffee hot!</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-xl" data-alt="A compact and portable blue bluetooth speaker." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC6Nt_p1f3Km6X3Zxl8-_b9K9OzLYXbMG-nbt_JVpiw7oumYtGfQJiPTtXS6w6dM6tkNsIvNO9tGqj713Wi6BhpbVZ3wp8bL9hxE3aNPf3AFTqqmsk4azOhMGWYBfkln5ymZdE5TcvgYXFESpk-GL9PJiPpMyS0GeIhaOFU1sBuQUV7xY3m-XRX2l7FLOq-RHaIR3DoIejnYVBYr7khDzebCXjQq2QWg2E7xwecT4tjdZbsDcByWWnE5k-rSJm_XsDGdtdNxZXJhr0-");'></div>
+<div class="flex flex-col">
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-medium leading-normal">Portable Speaker</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Waterproof</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-xl" data-alt="A hardcover fiction novel with an artistic cover." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBVK-LPp9joDJnfF11BFASzn2W9lW8vBpAS3MuPSFdRKhN9oBUe-85Yms8OOia1WGhQkhKEFm0ILYwS6aY-4GtIHxuQoSDY5lVDfyINuRW7jMcrsRhJYt9wcmkMAIcY5w_5RlllzQb2j06FA1FmirV62IXvBafKGZAKcYCP1CsVSqu_2_DkivREC0__dilzUR8BmM8swkoG5K7DcXSHmSkmFBPD0l9Ib6MszcnD6Bt1qaw-d2Xa0kvmJDXKW5rIALWWdl6A7VG9_L53");'></div>
+<div class="flex flex-col">
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-medium leading-normal">Hardcover Novel</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Latest bestseller</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-xl" data-alt="A bag of gourmet coffee beans from a local roaster." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDkoo2icfVRLlpsd0Z1-eu-L95qVJE9FRwjljJrMUR5_AMyPxxPtuNbcsOnfbS5HLjaiUIrNTTJ0v17y5mkcdNyqI--_e6wWg7Xkl-VYCME1kfMPZ743FtZu9zR8dan7arHeJ8_iCW2hl9RO1UFOe88C7aEQwuvmFPiv2U22Vzu07dXebSYDpLs0lilKn0-MP8qpZ94cAR2C86-N-aJwwN5uhCJyuA7MlJVKndYgZNSd7Bna9nDpaDP3-9vc1MuX1JBTjm5k7VSFF89");'></div>
+<div class="flex flex-col">
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-medium leading-normal">Gourmet Coffee</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Light roast beans</p>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 right-0 z-10">
+<div class="flex gap-2 border-t border-primary/10 dark:border-white/10 bg-background-light/80 dark:bg-background-dark/80 px-4 pb-3 pt-2 backdrop-blur-sm">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-text-light-secondary dark:text-text-dark-secondary" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-text-light-secondary dark:text-text-dark-secondary" href="#">
+<span class="material-symbols-outlined text-2xl">group</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Friends</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-2xl">add_circle</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Add Wish</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-text-light-primary dark:text-text-dark-primary" href="#">
+<span class="material-symbols-outlined text-2xl fill" style="font-variation-settings: 'FILL' 1;">person</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Profile</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>

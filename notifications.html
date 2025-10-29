@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wishlist Requests</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#FF6F61", // Vibrant Coral
+            "background-light": "#fef9f8", // Lighter, warmer background
+            "background-dark": "#2a1a18", // Warmer dark background
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style type="text/tailwindcss">
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative mx-auto flex h-auto min-h-screen w-full max-w-md flex-col bg-white dark:bg-[#1c1210] group/design-root overflow-x-hidden">
+<header class="sticky top-0 z-10 flex items-center justify-between border-b border-slate-200/80 bg-white/80 p-4 pb-3 backdrop-blur-sm dark:border-slate-800/80 dark:bg-[#1c1210]/80">
+<div class="flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-2xl text-slate-800 dark:text-slate-200">arrow_back_ios_new</span>
+</div>
+<h1 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-slate-800 dark:text-slate-200">Wishlist Requests</h1>
+<div class="relative flex w-10 items-center justify-center">
+<span class="material-symbols-outlined text-2xl text-slate-800 dark:text-slate-200">notifications</span>
+<div class="absolute right-1 top-0 flex h-4 w-4 items-center justify-center rounded-full border-2 border-white bg-primary text-[10px] font-bold text-white dark:border-[#1c1210]">3</div>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto px-4 pt-4">
+<div class="flex flex-col gap-4">
+<div class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900/50">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-1 items-start gap-4">
+<div class="h-[56px] w-[56px] shrink-0 rounded-full bg-cover bg-center bg-no-repeat" data-alt="Profile picture of Alice Johnson" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcjAm80t8FuQRbkMeEr3EbsHImbUuXRqr_hhtO20afz5RV0ntHhle5Gv31MWeHr_TeAbIQuIVyA_OGGQRA76oUrkyvlbTwJNptDUVG-ki_GTeLsWKr9ihh_4aFuxTpc1l-bSRz0i6vA2XqVkY7DBMUvJa_h0_ZvKtBkCSk3lEKZi9ZCzjDd2IYWPsVU-4Efo0tVpthrrzmM0VRHjNrafUQdFbth94tYdQf2-bqb7yfbVcLrAiVZZyLfyVfptB_kOQDl_VO-TFej3Gu");'></div>
+<div class="flex flex-col justify-center pt-1">
+<p class="text-base font-bold text-slate-800 dark:text-slate-200">Alice Johnson</p>
+<p class="text-sm font-normal text-slate-500 dark:text-slate-400">@alicej</p>
+<p class="mt-1 text-sm font-normal text-slate-400 dark:text-slate-500">2h ago</p>
+</div>
+</div>
+</div>
+<div class="mt-4 flex flex-1 justify-end gap-3">
+<button class="flex min-w-[96px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-slate-100 text-sm font-bold leading-normal tracking-[0.015em] text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">
+<span class="truncate">Decline</span>
+</button>
+<button class="flex min-w-[96px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-sm font-bold leading-normal tracking-[0.015em] text-white hover:bg-primary/90">
+<span class="truncate">Approve</span>
+</button>
+</div>
+</div>
+<div class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900/50">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-1 items-start gap-4">
+<div class="h-[56px] w-[56px] shrink-0 rounded-full bg-cover bg-center bg-no-repeat" data-alt="Profile picture of David Smith" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD4Pq2-AfaEHMF4m8JGlew40I6wTVfrsfwdlEYy1XgHSrtVTk8Wo-42vCCldc4giY9PEhY0DQJHs1BE6h7r_2PxySY2MFem-FveodjabGUI06h6iNirJcueF1lCl8khTrGrgukO-fkDYzHDZq3u4yQthuANi55wDuSKihNqe8Nk42snxrZblJIFOO3aspwBkyPXbBhkeDkhbzjgJqzc00Y9oaFbFCStDt0IyS0V47McGdSTwQ8E985NP52R7jHBjydDdEzBTUebbR8G");'></div>
+<div class="flex flex-col justify-center pt-1">
+<p class="text-base font-bold text-slate-800 dark:text-slate-200">David Smith</p>
+<p class="text-sm font-normal text-slate-500 dark:text-slate-400">@davids</p>
+<p class="mt-1 text-sm font-normal text-slate-400 dark:text-slate-500">1 day ago</p>
+</div>
+</div>
+</div>
+<div class="mt-4 flex flex-1 justify-end gap-3">
+<button class="flex min-w-[96px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-slate-100 text-sm font-bold leading-normal tracking-[0.015em] text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">
+<span class="truncate">Decline</span>
+</button>
+<button class="flex min-w-[96px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-sm font-bold leading-normal tracking-[0.015em] text-white hover:bg-primary/90">
+<span class="truncate">Approve</span>
+</button>
+</div>
+</div>
+<div class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900/50">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-1 items-start gap-4">
+<div class="h-[56px] w-[56px] shrink-0 rounded-full bg-cover bg-center bg-no-repeat" data-alt="Profile picture of Maya Rodriguez" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7WHENqjFtfony5aEUaqNpKEsMYg5w_q8mHDcTm4TLaPR8SihC-ifRTsqyPyYctVJvoaalVpGUMcEPo9XtMNW0pmhfiz_ypsAYozpx9hb7lKShmYcT2W0532FJ8RYI7dVCKZd5dtdI5SUXgPTNPbBj2RXXw2iU5I3RZF_j-tIENw1mjkdjwCXEsiR5P__Um5-L0bwT3LOtx7kVOoGWhfPJFatDRAgWskPcpEBVfndgroV0VA8XRQea72UFobfzlOi4hW8BFxDJbN-G");'></div>
+<div class="flex flex-col justify-center pt-1">
+<p class="text-base font-bold text-slate-800 dark:text-slate-200">Maya Rodriguez</p>
+<p class="text-sm font-normal text-slate-500 dark:text-slate-400">@maya_r</p>
+<p class="mt-1 text-sm font-normal text-slate-400 dark:text-slate-500">3 days ago</p>
+</div>
+</div>
+</div>
+<div class="mt-4 flex flex-1 justify-end gap-3">
+<button class="flex min-w-[96px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-slate-100 text-sm font-bold leading-normal tracking-[0.015em] text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">
+<span class="truncate">Decline</span>
+</button>
+<button class="flex min-w-[96px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-sm font-bold leading-normal tracking-[0.015em] text-white hover:bg-primary/90">
+<span class="truncate">Approve</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center rounded-xl border border-dashed border-slate-300 bg-slate-50 px-6 py-12 text-center dark:border-slate-700 dark:bg-slate-900/30">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-slate-200 text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+<span class="material-symbols-outlined text-4xl">mark_email_read</span>
+</div>
+<h3 class="mt-4 text-lg font-bold text-slate-800 dark:text-slate-200">All Caught Up!</h3>
+<p class="mt-1 max-w-xs text-sm text-slate-500 dark:text-slate-400">You have no new wishlist requests right now.</p>
+</div>
+<div class="h-16"></div> 
+</div>
+</main>
+<nav class="fixed bottom-0 z-10 w-full max-w-md border-t border-slate-200/80 bg-white/80 backdrop-blur-sm dark:border-slate-800/80 dark:bg-[#1c1210]/80">
+<div class="flex h-16 items-center justify-around">
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">search</span>
+<span class="text-xs font-medium">Search</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary dark:text-primary" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">notifications</span>
+<span class="text-xs font-bold">Requests</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</div>
+</nav>
+</div>
+
+</body></html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gift Wishlist Sign Up</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#FF6F61", // Vibrant Coral
+            "background-light": "#fef9f8", // Lighter, warmer background
+            "background-dark": "#2a1a18", // Darker, warmer background
+            "card-light": "#ffffff",
+            "card-dark": "#3c2522", // Darker, warmer card
+            "text-light": "#1c1413", // Darker text for contrast
+            "text-dark": "#fef9f8", // Match light background
+            "text-secondary-light": "#a17e79", // Warmer secondary text
+            "text-secondary-dark": "#b89a95", // Warmer secondary text for dark mode
+            "border-light": "#f2e6e4", // Warmer border
+            "border-dark": "#634742" // Warmer border for dark mode
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    input[type="date"]::-webkit-calendar-picker-indicator {
+        opacity: 0.6;
+        cursor: pointer;
+    }
+    .dark input[type="date"]::-webkit-calendar-picker-indicator {
+        filter: invert(1);
+        opacity: 0.6;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex min-h-screen w-full flex-col items-center justify-center bg-background-light dark:bg-background-dark p-4 group/design-root">
+<div class="absolute inset-0 z-0">
+<svg class="text-primary/10 dark:text-primary/5" height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="60" id="giftPattern" patternUnits="userSpaceOnUse" width="60">
+<path d="M10 20 L20 10 L30 20 L20 30 Z" fill="none" stroke="currentColor" stroke-width="1"></path>
+<circle cx="45" cy="45" fill="none" r="5" stroke="currentColor" stroke-width="1"></circle>
+</pattern>
+</defs>
+<rect fill="url(#giftPattern)" height="100%" width="100%"></rect>
+</svg>
+</div>
+<div class="relative z-10 w-full max-w-sm rounded-xl bg-card-light dark:bg-card-dark p-6 shadow-lg sm:p-8">
+<div class="flex flex-col items-center text-center">
+<h1 class="text-text-light dark:text-text-dark tracking-light text-[32px] font-bold leading-tight pb-2">Create Account</h1>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-base font-normal leading-normal pb-6">Join our community of friends!</p>
+</div>
+<form class="flex flex-col gap-4">
+<div class="flex flex-col">
+<label class="flex flex-col">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal pb-2">Name</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark h-14 placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark p-[15px] text-base font-normal leading-normal" placeholder="Enter your full name" type="text" value=""/>
+</label>
+</div>
+<div class="flex flex-col">
+<label class="flex flex-col">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal pb-2">Email</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark h-14 placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark p-[15px] text-base font-normal leading-normal" placeholder="Enter your email" type="email" value=""/>
+</label>
+</div>
+<div class="flex flex-col">
+<label class="flex flex-col">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal pb-2">Birthday</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark h-14 placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark p-[15px] text-base font-normal leading-normal" placeholder="Select your birthday" type="date" value=""/>
+</label>
+</div>
+<div class="flex flex-col">
+<label class="flex flex-col">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal pb-2">Password</p>
+<div class="flex w-full flex-1 items-stretch rounded-lg">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark h-14 placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark p-[15px] rounded-r-none border-r-0 pr-2 text-base font-normal leading-normal" placeholder="Create a password" type="password" value=""/>
+<div class="text-text-secondary-light dark:text-text-secondary-dark flex border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark items-center justify-center pr-[15px] rounded-r-lg border-l-0">
+<span class="material-symbols-outlined cursor-pointer">visibility_off</span>
+</div>
+</div>
+</label>
+</div>
+<div class="flex pt-4">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 flex-1 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
+<span class="truncate">Sign Up</span>
+</button>
+</div>
+<div class="flex items-center justify-center pt-4">
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">
+            Already have an account? <a class="font-bold text-primary hover:underline" href="#">Log In</a>
+</p>
+</div>
+</form>
+</div>
+</div>
+</body></html>

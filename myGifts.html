@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Wishlist</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ff7f50", // Coral
+                        "background-light": "#f8fafc", // slate-50
+                        "background-dark": "#0f172a", // slate-900
+                        "card-light": "#ffffff",
+                        "card-dark": "#1e293b", // slate-800
+                        "text-light-primary": "#334155", // slate-700
+                        "text-dark-primary": "#e2e8f0", // slate-200
+                        "text-light-secondary": "#64748b", // slate-500
+                        "text-dark-secondary": "#94a3b8", // slate-400
+                        "destructive": "#ef4444" // red-500
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="sticky top-0 z-10 flex h-16 items-center border-b border-slate-200/80 dark:border-slate-800/80 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm px-4">
+<h1 class="text-xl font-bold text-text-light-primary dark:text-text-dark-primary flex-1">My Wishlist</h1>
+<button class="flex items-center justify-center rounded-full h-10 w-10 text-text-light-primary dark:text-text-dark-primary">
+<span class="material-symbols-outlined text-3xl">account_circle</span>
+</button>
+</div>
+<main class="flex-grow pb-24">
+<div class="p-4 grid grid-cols-1 gap-4">
+<div class="relative flex flex-col items-stretch justify-start rounded-xl shadow-sm bg-card-light dark:bg-card-dark @container group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl" data-alt="A pair of sleek, modern black over-ear headphones." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCjcJL8iXM9e1paXvXywhGFF4jy4TR-hFgnnAn-RVhXHRWNJg2YV03a_vz9OXC9W0tpknEJplVaQMjCZXKXFqoLIu7fxJTk75YyMnuGs8lZ-A2LmFDwGmT5hEFCFMRuUY0_IwaaEX2QFX-eNqM6cg1AmRz6xA45Dv5D8J0Bc59BjjTEki5-7JhhfKS5JGxrryge-jE_-sIJo_3ff2Ej0K5i9OEF-hxVsDFuKiY1SBc6dEB2Mx4IGjgb0UFB3s8b0-z8ZYJowEzhqOch");'></div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-1 p-4">
+<p class="text-lg font-bold leading-tight tracking-tight text-text-light-primary dark:text-text-dark-primary">Noise-Cancelling Headphones</p>
+<p class="text-base font-normal leading-normal text-text-light-secondary dark:text-text-dark-secondary">Sony WH-1000XM5, preferably in black.</p>
+</div>
+<div class="absolute top-2 right-2">
+<button class="flex items-center justify-center h-10 w-10 rounded-full bg-black/30 text-white backdrop-blur-sm">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+<div class="absolute right-0 top-11 z-10 w-32 origin-top-right scale-100 opacity-100 rounded-lg shadow-md bg-card-light dark:bg-card-dark ring-1 ring-slate-200 dark:ring-slate-700">
+<a class="flex items-center gap-2 px-4 py-2 text-sm text-text-light-primary dark:text-text-dark-primary hover:bg-slate-100 dark:hover:bg-slate-700 rounded-t-lg" href="#">
+<span class="material-symbols-outlined text-base">edit</span>
+<span>Edit</span>
+</a>
+<a class="flex items-center gap-2 px-4 py-2 text-sm text-destructive dark:text-destructive hover:bg-slate-100 dark:hover:bg-slate-700 rounded-b-lg" href="#">
+<span class="material-symbols-outlined text-base">delete</span>
+<span>Delete</span>
+</a>
+</div>
+</div>
+</div>
+<div class="relative flex flex-col items-stretch justify-start rounded-xl shadow-sm bg-card-light dark:bg-card-dark @container">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl" data-alt="A stainless steel automatic espresso machine on a kitchen counter." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB6wPWly4-66zAWgKj7f-u5zqQi3BMEiiW-j9rq3Lgyh_qeY_lbfSKOE4cxhBkWjXwqDPd8yr-tcXxjCw5p5ykhIk-grxZdPkr6AQTwSqqiIFxqLHXmENRQB_Ew0yr4tGhppJ13PhWXRErfcY3BjNGQlj__LYBupG76NdwSkaMeU5xRS-bA-bCiyG90Z0PCDJ-STTcSx9Mq0qaLC5nOsEv5bJhzLuE9LyaFaT9qsT82tYGCQS1YP6Spgte392EvH_LHlDT2pSeBhXVK");'></div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-1 p-4">
+<p class="text-lg font-bold leading-tight tracking-tight text-text-light-primary dark:text-text-dark-primary">Automatic Espresso Machine</p>
+<p class="text-base font-normal leading-normal text-text-light-secondary dark:text-text-dark-secondary">Breville Barista Express, stainless steel.</p>
+</div>
+<div class="absolute top-2 right-2">
+<button class="peer flex items-center justify-center h-10 w-10 rounded-full bg-black/30 text-white backdrop-blur-sm">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+<div class="absolute right-0 top-11 z-10 w-32 origin-top-right scale-95 opacity-0 transition-all peer-focus:scale-100 peer-focus:opacity-100 focus:scale-100 focus:opacity-100 rounded-lg shadow-md bg-card-light dark:bg-card-dark ring-1 ring-slate-200 dark:ring-slate-700">
+<a class="flex items-center gap-2 px-4 py-2 text-sm text-text-light-primary dark:text-text-dark-primary hover:bg-slate-100 dark:hover:bg-slate-700 rounded-t-lg" href="#">
+<span class="material-symbols-outlined text-base">edit</span>
+<span>Edit</span>
+</a>
+<a class="flex items-center gap-2 px-4 py-2 text-sm text-destructive dark:text-destructive hover:bg-slate-100 dark:hover:bg-slate-700 rounded-b-lg" href="#">
+<span class="material-symbols-outlined text-base">delete</span>
+<span>Delete</span>
+</a>
+</div>
+</div>
+</div>
+<div class="relative flex flex-col items-stretch justify-start rounded-xl shadow-sm bg-card-light dark:bg-card-dark @container">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl" data-alt="A minimalist watch with a brown leather strap on a textured surface." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCQFCflLrOVWSIZrDg6ED9V5l6X7gLAEax_pikmMefi_Ln4E1x_T-_622GXlOxxVdzoom4vxv3j00fb7xih5Nd6KjNkKpCEUw5j8iw8jCERd0-PmJOkmd-sylhmIXlkQzmPc8bYfGqeCkOUXdDBuAT8Ggm6eW9aVnBConTnbv4WNcH5gSDupG10UdnzWnXlWKtf_H_K71B6YDGBBcgYkNwVxm-LZhus0UUiC7ZcNDrPv6S77g-JjqkhwZL2D79sdW3B9bOmi-T-5JYX");'></div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-1 p-4">
+<p class="text-lg font-bold leading-tight tracking-tight text-text-light-primary dark:text-text-dark-primary">The Minimalist Watch</p>
+<p class="text-base font-normal leading-normal text-text-light-secondary dark:text-text-dark-secondary">Classic design with a brown leather strap.</p>
+</div>
+<div class="absolute top-2 right-2">
+<button class="peer flex items-center justify-center h-10 w-10 rounded-full bg-black/30 text-white backdrop-blur-sm">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+<div class="absolute right-0 top-11 z-10 w-32 origin-top-right scale-95 opacity-0 transition-all peer-focus:scale-100 peer-focus:opacity-100 focus:scale-100 focus:opacity-100 rounded-lg shadow-md bg-card-light dark:bg-card-dark ring-1 ring-slate-200 dark:ring-slate-700">
+<a class="flex items-center gap-2 px-4 py-2 text-sm text-text-light-primary dark:text-text-dark-primary hover:bg-slate-100 dark:hover:bg-slate-700 rounded-t-lg" href="#">
+<span class="material-symbols-outlined text-base">edit</span>
+<span>Edit</span>
+</a>
+<a class="flex items-center gap-2 px-4 py-2 text-sm text-destructive dark:text-destructive hover:bg-slate-100 dark:hover:bg-slate-700 rounded-b-lg" href="#">
+<span class="material-symbols-outlined text-base">delete</span>
+<span>Delete</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-6 right-6 z-20">
+<button class="flex h-14 w-14 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-white shadow-lg transition-transform hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+</div>
+</body></html>
